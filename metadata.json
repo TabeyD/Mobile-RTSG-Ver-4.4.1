@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix War Front Mobile RTSG V4.25",
+  "description": "Mobile-first 2D top-down real-time strategy game with single-player AI skirmish and live WebSocket multiplayer. ver4.25\n",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
